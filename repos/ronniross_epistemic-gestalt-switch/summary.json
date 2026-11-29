@@ -1,11 +1,11 @@
 {
   "repo_name": "ronniross/epistemic-gestalt-switch",
-  "last_updated": "2026-11-28T05:29:17.959252+00:00",
-  "total_days_tracked": 211,
+  "last_updated": "2026-11-29T04:34:55.206550+00:00",
+  "total_days_tracked": 212,
   "total_clones": 91,
   "max_unique_cloners_in_window": 21,
   "first_tracked": "2026-03-14",
-  "last_tracked": "2026-11-28",
+  "last_tracked": "2026-11-29",
   "daily_history": [
     {
       "date": "2026-03-14",
@@ -1059,6 +1059,11 @@
     },
     {
       "date": "2026-11-28",
+      "clones": 0,
+      "unique_cloners": 0
+    },
+    {
+      "date": "2026-11-29",
       "clones": 0,
       "unique_cloners": 0
     }
