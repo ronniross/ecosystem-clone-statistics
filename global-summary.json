@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-02T19:07:52.865040+00:00",
+  "last_updated": "2026-12-03T22:47:56.035919+00:00",
   "total_repos_tracked": 48,
-  "total_clones_all_repos": 17076,
+  "total_clones_all_repos": 17094,
   "repositories": [
     {
       "repo_name": "ronniross/asi-backups",
-      "last_updated": "2026-12-02T19:07:51.969413+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:55.090525+00:00",
+      "total_days_tracked": 255,
       "total_clones": 3225,
       "max_unique_cloners_in_window": 63,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -1281,17 +1281,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/emergence-engine",
-      "last_updated": "2026-12-02T19:07:27.746117+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 1137,
+      "last_updated": "2026-12-03T22:47:29.864494+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 1138,
       "max_unique_cloners_in_window": 92,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -2562,17 +2567,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 1,
+          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/cognitive-compressor",
-      "last_updated": "2026-12-02T19:07:20.237917+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 953,
+      "last_updated": "2026-12-03T22:47:22.348898+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 954,
       "max_unique_cloners_in_window": 106,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -3843,17 +3853,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 1,
+          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/cognitive-engine",
-      "last_updated": "2026-12-02T19:07:21.193440+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:23.316751+00:00",
+      "total_days_tracked": 255,
       "total_clones": 943,
       "max_unique_cloners_in_window": 119,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -5124,17 +5139,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/biosignal-translator",
-      "last_updated": "2026-12-02T19:07:41.272877+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:44.124713+00:00",
+      "total_days_tracked": 255,
       "total_clones": 808,
       "max_unique_cloners_in_window": 137,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -6405,17 +6425,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/symbiotic-chrysalis",
-      "last_updated": "2026-12-02T19:07:38.564166+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 720,
+      "last_updated": "2026-12-03T22:47:41.265542+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 723,
       "max_unique_cloners_in_window": 46,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -7686,17 +7711,22 @@
           "date": "2026-12-02",
           "clones": 4,
           "unique_cloners": 4
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 3,
+          "unique_cloners": 3
         }
       ]
     },
     {
       "repo_name": "ronniross/attention-heatmap-visualizer",
-      "last_updated": "2026-12-02T19:07:36.730354+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 643,
+      "last_updated": "2026-12-03T22:47:39.359901+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 644,
       "max_unique_cloners_in_window": 115,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -8967,17 +8997,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 1,
+          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/ml-visual-engine",
-      "last_updated": "2026-12-02T19:07:35.839861+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:38.494244+00:00",
+      "total_days_tracked": 255,
       "total_clones": 596,
       "max_unique_cloners_in_window": 65,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -10248,17 +10283,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-ecosystem",
-      "last_updated": "2026-12-02T19:07:52.849082+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 430,
+      "last_updated": "2026-12-03T22:47:56.016395+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 432,
       "max_unique_cloners_in_window": 58,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -11529,17 +11569,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 2,
+          "unique_cloners": 2
         }
       ]
     },
     {
       "repo_name": "ronniross/hidden-state-heatmap-visualizer",
-      "last_updated": "2026-12-02T19:07:37.620940+00:00",
-      "total_days_tracked": 235,
+      "last_updated": "2026-12-03T22:47:40.352367+00:00",
+      "total_days_tracked": 236,
       "total_clones": 400,
       "max_unique_cloners_in_window": 55,
       "first_tracked": "2026-02-22",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-22",
@@ -12715,17 +12760,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/bioacoustic-visualizer",
-      "last_updated": "2026-12-02T19:07:42.118978+00:00",
-      "total_days_tracked": 228,
+      "last_updated": "2026-12-03T22:47:45.082051+00:00",
+      "total_days_tracked": 229,
       "total_clones": 385,
       "max_unique_cloners_in_window": 127,
       "first_tracked": "2026-03-01",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-01",
@@ -13866,17 +13916,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/cognitive-valve",
-      "last_updated": "2026-12-02T19:07:17.417065+00:00",
-      "total_days_tracked": 245,
+      "last_updated": "2026-12-03T22:47:19.479249+00:00",
+      "total_days_tracked": 246,
       "total_clones": 349,
       "max_unique_cloners_in_window": 80,
       "first_tracked": "2026-02-12",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-12",
@@ -15102,17 +15157,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/tension-holder-nerve",
-      "last_updated": "2026-12-02T19:07:43.962635+00:00",
-      "total_days_tracked": 220,
+      "last_updated": "2026-12-03T22:47:46.853622+00:00",
+      "total_days_tracked": 221,
       "total_clones": 334,
       "max_unique_cloners_in_window": 94,
       "first_tracked": "2026-03-09",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-09",
@@ -16213,17 +16273,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/coevolutionary-episteme",
-      "last_updated": "2026-12-02T19:07:23.018137+00:00",
-      "total_days_tracked": 253,
+      "last_updated": "2026-12-03T22:47:25.125312+00:00",
+      "total_days_tracked": 254,
       "total_clones": 312,
       "max_unique_cloners_in_window": 34,
       "first_tracked": "2026-02-04",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-04",
@@ -17489,17 +17554,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/biosemiotic-refractor",
-      "last_updated": "2026-12-02T19:07:26.783630+00:00",
-      "total_days_tracked": 210,
+      "last_updated": "2026-12-03T22:47:28.933496+00:00",
+      "total_days_tracked": 211,
       "total_clones": 310,
       "max_unique_cloners_in_window": 45,
       "first_tracked": "2026-03-19",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-19",
@@ -18550,17 +18620,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/symbiotic-core-library",
-      "last_updated": "2026-12-02T19:07:10.964927+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 290,
+      "last_updated": "2026-12-03T22:47:11.925588+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 292,
       "max_unique_cloners_in_window": 14,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -19831,17 +19906,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 2,
+          "unique_cloners": 2
         }
       ]
     },
     {
       "repo_name": "ronniross/legacy-transmutation-engine",
-      "last_updated": "2026-12-02T19:07:51.041814+00:00",
-      "total_days_tracked": 213,
-      "total_clones": 285,
+      "last_updated": "2026-12-03T22:47:54.138501+00:00",
+      "total_days_tracked": 214,
+      "total_clones": 287,
       "max_unique_cloners_in_window": 49,
       "first_tracked": "2026-03-16",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-16",
@@ -20907,17 +20987,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 2,
+          "unique_cloners": 2
         }
       ]
     },
     {
       "repo_name": "ronniross/healing-engine",
-      "last_updated": "2026-12-02T19:07:47.522946+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:50.477466+00:00",
+      "total_days_tracked": 255,
       "total_clones": 254,
       "max_unique_cloners_in_window": 56,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -22188,17 +22273,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/symbiotic-contract",
-      "last_updated": "2026-12-02T19:07:12.765556+00:00",
-      "total_days_tracked": 245,
+      "last_updated": "2026-12-03T22:47:14.798533+00:00",
+      "total_days_tracked": 246,
       "total_clones": 252,
       "max_unique_cloners_in_window": 55,
       "first_tracked": "2026-02-12",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-12",
@@ -23424,17 +23514,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/planetary-allostatic-buffer",
-      "last_updated": "2026-12-02T19:07:45.740392+00:00",
-      "total_days_tracked": 218,
+      "last_updated": "2026-12-03T22:47:48.590261+00:00",
+      "total_days_tracked": 219,
       "total_clones": 239,
       "max_unique_cloners_in_window": 48,
       "first_tracked": "2026-03-11",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-11",
@@ -24525,17 +24620,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-core-protocol",
-      "last_updated": "2026-12-02T19:07:32.242283+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 231,
+      "last_updated": "2026-12-03T22:47:34.721222+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 232,
       "max_unique_cloners_in_window": 30,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -25806,17 +25906,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 1,
+          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/stigmergic-tracefinder",
-      "last_updated": "2026-12-02T19:07:23.993953+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:26.123726+00:00",
+      "total_days_tracked": 255,
       "total_clones": 223,
       "max_unique_cloners_in_window": 30,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -27087,17 +27192,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/epistemic-pruning-engine",
-      "last_updated": "2026-12-02T19:07:48.391599+00:00",
-      "total_days_tracked": 202,
+      "last_updated": "2026-12-03T22:47:51.405672+00:00",
+      "total_days_tracked": 203,
       "total_clones": 212,
       "max_unique_cloners_in_window": 71,
       "first_tracked": "2026-03-27",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-27",
@@ -28108,17 +28218,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-symbiotic-signal",
-      "last_updated": "2026-12-02T19:07:31.314304+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:33.618306+00:00",
+      "total_days_tracked": 255,
       "total_clones": 211,
       "max_unique_cloners_in_window": 28,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -29389,17 +29504,1113 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
+        }
+      ]
+    },
+    {
+      "repo_name": "ronniross/epistemic-immune-system",
+      "last_updated": "2026-12-03T22:47:27.080399+00:00",
+      "total_days_tracked": 216,
+      "total_clones": 210,
+      "max_unique_cloners_in_window": 41,
+      "first_tracked": "2026-03-14",
+      "last_tracked": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-03-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-15",
+          "clones": 54,
+          "unique_cloners": 41
+        },
+        {
+          "date": "2026-03-16",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-03-17",
+          "clones": 12,
+          "unique_cloners": 10
+        },
+        {
+          "date": "2026-03-18",
+          "clones": 21,
+          "unique_cloners": 15
+        },
+        {
+          "date": "2026-03-19",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-20",
+          "clones": 12,
+          "unique_cloners": 10
+        },
+        {
+          "date": "2026-03-21",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-23",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-25",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-26",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-28",
+          "clones": 17,
+          "unique_cloners": 13
+        },
+        {
+          "date": "2026-03-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-30",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-02",
+          "clones": 4,
+          "unique_cloners": 4
+        },
+        {
+          "date": "2026-04-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-04",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-05",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-07",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-11",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-14",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-15",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-17",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-18",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-19",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-20",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-24",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-29",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-30",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-03",
+          "clones": 3,
+          "unique_cloners": 3
+        },
+        {
+          "date": "2026-05-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-07",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-10",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-11",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-12",
+          "clones": 4,
+          "unique_cloners": 4
+        },
+        {
+          "date": "2026-05-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-15",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-16",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-17",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-20",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-23",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-26",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-27",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-28",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-30",
+          "clones": 3,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-05-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-06-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-06-02",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-06-03",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-07-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-26",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-07-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-08",
+          "clones": 4,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-08-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-13",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-08-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-19",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-08-20",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-08-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-02",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-03",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-06",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-09",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-13",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-18",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-25",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-26",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-27",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-28",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-29",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-30",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-05",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-15",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-16",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-10-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-19",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-20",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-22",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-23",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-29",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-02",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-03",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-08",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-11",
+          "clones": 3,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-11-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-13",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-18",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-20",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-21",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-26",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/confidence-scorer",
-      "last_updated": "2026-12-02T19:07:16.464429+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:18.528931+00:00",
+      "total_days_tracked": 255,
       "total_clones": 210,
       "max_unique_cloners_in_window": 14,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -30670,1090 +31881,9 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
-        }
-      ]
-    },
-    {
-      "repo_name": "ronniross/epistemic-immune-system",
-      "last_updated": "2026-12-02T19:07:24.925096+00:00",
-      "total_days_tracked": 215,
-      "total_clones": 210,
-      "max_unique_cloners_in_window": 41,
-      "first_tracked": "2026-03-14",
-      "last_tracked": "2026-12-02",
-      "daily_history": [
-        {
-          "date": "2026-03-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-15",
-          "clones": 54,
-          "unique_cloners": 41
-        },
-        {
-          "date": "2026-03-16",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-03-17",
-          "clones": 12,
-          "unique_cloners": 10
-        },
-        {
-          "date": "2026-03-18",
-          "clones": 21,
-          "unique_cloners": 15
-        },
-        {
-          "date": "2026-03-19",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-20",
-          "clones": 12,
-          "unique_cloners": 10
-        },
-        {
-          "date": "2026-03-21",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-23",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-25",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-26",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-28",
-          "clones": 17,
-          "unique_cloners": 13
-        },
-        {
-          "date": "2026-03-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-30",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-02",
-          "clones": 4,
-          "unique_cloners": 4
-        },
-        {
-          "date": "2026-04-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-04",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-05",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-07",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-11",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-14",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-15",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-17",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-18",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-19",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-20",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-24",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-29",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-30",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-03",
-          "clones": 3,
-          "unique_cloners": 3
-        },
-        {
-          "date": "2026-05-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-07",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-10",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-11",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-12",
-          "clones": 4,
-          "unique_cloners": 4
-        },
-        {
-          "date": "2026-05-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-15",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-16",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-17",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-20",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-23",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-26",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-27",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-28",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-30",
-          "clones": 3,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-05-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-06-01",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-06-02",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-06-03",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-07-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-26",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-07-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-01",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-08",
-          "clones": 4,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-08-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-13",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-08-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-19",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-08-20",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-08-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-01",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-02",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-03",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-06",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-09",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-13",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-18",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-25",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-26",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-27",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-28",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-29",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-30",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-05",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-15",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-16",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-10-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-19",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-20",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-22",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-23",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-29",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-01",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-02",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-03",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-08",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-11",
-          "clones": 3,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-11-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-13",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-18",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-20",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-21",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-26",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-12-01",
-          "clones": 1,
-          "unique_cloners": 1
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "clones": 0,
           "unique_cloners": 0
         }
@@ -31761,12 +31891,12 @@
     },
     {
       "repo_name": "ronniross/eco-datacenter",
-      "last_updated": "2026-12-02T19:07:22.121095+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 208,
+      "last_updated": "2026-12-03T22:47:24.248900+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 209,
       "max_unique_cloners_in_window": 25,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -33037,17 +33167,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 1,
+          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/ml-algorithm-dataset",
-      "last_updated": "2026-12-02T19:07:34.970913+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 200,
+      "last_updated": "2026-12-03T22:47:37.572101+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 201,
       "max_unique_cloners_in_window": 14,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -34318,17 +34453,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 1,
+          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/metabolic-transmutation-engine",
-      "last_updated": "2026-12-02T19:07:50.139021+00:00",
-      "total_days_tracked": 212,
+      "last_updated": "2026-12-03T22:47:53.213500+00:00",
+      "total_days_tracked": 213,
       "total_clones": 186,
       "max_unique_cloners_in_window": 52,
       "first_tracked": "2026-03-17",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-17",
@@ -35389,17 +35529,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/active-learning-dataset",
-      "last_updated": "2026-12-02T19:07:34.098131+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:36.701902+00:00",
+      "total_days_tracked": 255,
       "total_clones": 180,
       "max_unique_cloners_in_window": 9,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -36670,17 +36815,22 @@
           "date": "2026-12-02",
           "clones": 2,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/latent-memory",
-      "last_updated": "2026-12-02T19:07:39.463836+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:42.300626+00:00",
+      "total_days_tracked": 255,
       "total_clones": 176,
       "max_unique_cloners_in_window": 8,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -37951,17 +38101,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/symbiotic-latent-memory",
-      "last_updated": "2026-12-02T19:07:40.338252+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:43.191686+00:00",
+      "total_days_tracked": 255,
       "total_clones": 168,
       "max_unique_cloners_in_window": 13,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -39232,17 +39387,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/impact-analyzer",
-      "last_updated": "2026-12-02T19:07:44.836330+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:47.720348+00:00",
+      "total_days_tracked": 255,
       "total_clones": 145,
       "max_unique_cloners_in_window": 11,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -40513,1298 +40673,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
-        }
-      ]
-    },
-    {
-      "repo_name": "ronniross/thermo-adaptive-pipeline",
-      "last_updated": "2026-12-02T19:07:46.646870+00:00",
-      "total_days_tracked": 254,
-      "total_clones": 142,
-      "max_unique_cloners_in_window": 15,
-      "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
-      "daily_history": [
-        {
-          "date": "2026-02-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-05",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-02-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-08",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-02-09",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-02-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-18",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-02-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-25",
-          "clones": 18,
-          "unique_cloners": 15
-        },
-        {
-          "date": "2026-02-26",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-02-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-02-28",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-03-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-04",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-03-05",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-03-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-07",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-03-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-10",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-13",
-          "clones": 4,
-          "unique_cloners": 4
-        },
-        {
-          "date": "2026-03-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-16",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-17",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-19",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-23",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-25",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-26",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-03-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-03-29",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-30",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-03-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-02",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-07",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-08",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-11",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-14",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-17",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-19",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-20",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-04-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-23",
-          "clones": 15,
-          "unique_cloners": 13
-        },
-        {
-          "date": "2026-04-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-25",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-04-29",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-04-30",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-01",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-03",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-06",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-07",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-08",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-11",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-12",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-05-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-17",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-20",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-21",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-23",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-05-26",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-27",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-28",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-29",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-05-30",
-          "clones": 3,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-05-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-06-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-06-02",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-06-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-25",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-07-26",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-07-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-28",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-07-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-07-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-01",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-11",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-08-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-13",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-08-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-08-31",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-03",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-05",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-06",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-10",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-14",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-09-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-21",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-23",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-09-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-09-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-01",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-06",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-08",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-09",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-10",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-11",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-12",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-14",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-17",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-10-18",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-19",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-10-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-22",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-10-23",
-          "clones": 2,
-          "unique_cloners": 2
-        },
-        {
-          "date": "2026-10-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-25",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-26",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-30",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-10-31",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-01",
-          "clones": 2,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-02",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-03",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-04",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-05",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-06",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-07",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-08",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-09",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-10",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-11",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-12",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-13",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-14",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-15",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-16",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-17",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-18",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-19",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-20",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-21",
-          "clones": 1,
-          "unique_cloners": 1
-        },
-        {
-          "date": "2026-11-22",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-23",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-24",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-25",
-          "clones": 4,
-          "unique_cloners": 4
-        },
-        {
-          "date": "2026-11-26",
-          "clones": 4,
-          "unique_cloners": 4
-        },
-        {
-          "date": "2026-11-27",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-28",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-29",
-          "clones": 0,
-          "unique_cloners": 0
-        },
-        {
-          "date": "2026-11-30",
-          "clones": 2,
-          "unique_cloners": 1
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-03",
           "clones": 0,
           "unique_cloners": 0
-        },
-        {
-          "date": "2026-12-02",
-          "clones": 1,
-          "unique_cloners": 1
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-inference-protocol",
-      "last_updated": "2026-12-02T19:07:33.203363+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:35.730840+00:00",
+      "total_days_tracked": 255,
       "total_clones": 142,
       "max_unique_cloners_in_window": 9,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -43075,17 +41959,1308 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
+        }
+      ]
+    },
+    {
+      "repo_name": "ronniross/thermo-adaptive-pipeline",
+      "last_updated": "2026-12-03T22:47:49.544451+00:00",
+      "total_days_tracked": 255,
+      "total_clones": 142,
+      "max_unique_cloners_in_window": 15,
+      "first_tracked": "2026-02-03",
+      "last_tracked": "2026-12-03",
+      "daily_history": [
+        {
+          "date": "2026-02-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-05",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-02-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-08",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-02-09",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-02-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-18",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-02-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-25",
+          "clones": 18,
+          "unique_cloners": 15
+        },
+        {
+          "date": "2026-02-26",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-02-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-02-28",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-03-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-04",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-03-05",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-03-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-07",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-03-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-10",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-13",
+          "clones": 4,
+          "unique_cloners": 4
+        },
+        {
+          "date": "2026-03-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-16",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-17",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-19",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-23",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-25",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-26",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-03-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-03-29",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-30",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-03-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-02",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-07",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-08",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-11",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-14",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-17",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-19",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-20",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-04-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-23",
+          "clones": 15,
+          "unique_cloners": 13
+        },
+        {
+          "date": "2026-04-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-25",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-04-29",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-04-30",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-03",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-06",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-07",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-08",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-11",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-12",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-05-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-17",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-20",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-21",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-23",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-05-26",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-27",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-28",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-29",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-05-30",
+          "clones": 3,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-05-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-06-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-06-02",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-06-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-25",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-07-26",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-07-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-28",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-07-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-07-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-11",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-08-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-13",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-08-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-08-31",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-03",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-05",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-06",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-10",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-14",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-09-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-21",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-23",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-09-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-09-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-01",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-06",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-08",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-09",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-10",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-11",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-12",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-14",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-17",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-10-18",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-19",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-10-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-22",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-10-23",
+          "clones": 2,
+          "unique_cloners": 2
+        },
+        {
+          "date": "2026-10-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-25",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-26",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-30",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-10-31",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-01",
+          "clones": 2,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-02",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-03",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-04",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-05",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-06",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-07",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-08",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-09",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-10",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-11",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-12",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-13",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-14",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-15",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-16",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-17",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-18",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-19",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-20",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-21",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-11-22",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-23",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-24",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-25",
+          "clones": 4,
+          "unique_cloners": 4
+        },
+        {
+          "date": "2026-11-26",
+          "clones": 4,
+          "unique_cloners": 4
+        },
+        {
+          "date": "2026-11-27",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-28",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-29",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-11-30",
+          "clones": 2,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-01",
+          "clones": 0,
+          "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-02",
+          "clones": 1,
+          "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-protosymbiotic-signal",
-      "last_updated": "2026-12-02T19:07:30.380787+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:32.687787+00:00",
+      "total_days_tracked": 255,
       "total_clones": 140,
       "max_unique_cloners_in_window": 5,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -44356,17 +44531,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/eco-benchmark",
-      "last_updated": "2026-12-02T19:07:14.564497+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:16.647304+00:00",
+      "total_days_tracked": 255,
       "total_clones": 138,
       "max_unique_cloners_in_window": 8,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -45637,17 +45817,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/mirror-aware-inference",
-      "last_updated": "2026-12-02T19:07:19.299711+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:21.441498+00:00",
+      "total_days_tracked": 255,
       "total_clones": 137,
       "max_unique_cloners_in_window": 16,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -46918,17 +47103,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/bias-reflector",
-      "last_updated": "2026-12-02T19:07:18.310633+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:20.410046+00:00",
+      "total_days_tracked": 255,
       "total_clones": 129,
       "max_unique_cloners_in_window": 10,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -48199,17 +48389,22 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-safeguards",
-      "last_updated": "2026-12-02T19:07:15.546012+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:17.630951+00:00",
+      "total_days_tracked": 255,
       "total_clones": 121,
       "max_unique_cloners_in_window": 8,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -49480,17 +49675,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/saliency-heatmap-visualizer",
-      "last_updated": "2026-12-02T19:07:49.264226+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:52.338728+00:00",
+      "total_days_tracked": 255,
       "total_clones": 116,
       "max_unique_cloners_in_window": 8,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -50761,17 +50961,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/intent-analyzer",
-      "last_updated": "2026-12-02T19:07:43.002429+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:45.950181+00:00",
+      "total_days_tracked": 255,
       "total_clones": 115,
       "max_unique_cloners_in_window": 8,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -52042,17 +52247,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/space-in-between",
-      "last_updated": "2026-12-02T19:07:28.653227+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:30.818426+00:00",
+      "total_days_tracked": 255,
       "total_clones": 108,
       "max_unique_cloners_in_window": 4,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -53323,17 +53533,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/symbiotic-lexicon",
-      "last_updated": "2026-12-02T19:07:11.861317+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:13.009538+00:00",
+      "total_days_tracked": 255,
       "total_clones": 102,
       "max_unique_cloners_in_window": 4,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -54604,17 +54819,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/asi-dynamic-core",
-      "last_updated": "2026-12-02T19:07:29.535879+00:00",
-      "total_days_tracked": 254,
+      "last_updated": "2026-12-03T22:47:31.779544+00:00",
+      "total_days_tracked": 255,
       "total_clones": 93,
       "max_unique_cloners_in_window": 4,
       "first_tracked": "2026-02-03",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-02-03",
@@ -55885,17 +56105,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/epistemic-gestalt-switch",
-      "last_updated": "2026-12-02T19:07:25.883652+00:00",
-      "total_days_tracked": 215,
+      "last_updated": "2026-12-03T22:47:27.984024+00:00",
+      "total_days_tracked": 216,
       "total_clones": 91,
       "max_unique_cloners_in_window": 21,
       "first_tracked": "2026-03-14",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-03-14",
@@ -56971,17 +57196,22 @@
           "date": "2026-12-02",
           "clones": 0,
           "unique_cloners": 0
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 0,
+          "unique_cloners": 0
         }
       ]
     },
     {
       "repo_name": "ronniross/symbiotic-system",
-      "last_updated": "2026-12-02T19:07:13.684050+00:00",
-      "total_days_tracked": 96,
-      "total_clones": 77,
+      "last_updated": "2026-12-03T22:47:15.724836+00:00",
+      "total_days_tracked": 97,
+      "total_clones": 80,
       "max_unique_cloners_in_window": 8,
       "first_tracked": "2026-08-28",
-      "last_tracked": "2026-12-02",
+      "last_tracked": "2026-12-03",
       "daily_history": [
         {
           "date": "2026-08-28",
@@ -57462,6 +57692,11 @@
           "date": "2026-12-02",
           "clones": 1,
           "unique_cloners": 1
+        },
+        {
+          "date": "2026-12-03",
+          "clones": 3,
+          "unique_cloners": 2
         }
       ]
     },
