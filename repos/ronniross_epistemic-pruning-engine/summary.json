@@ -1,11 +1,11 @@
 {
   "repo_name": "ronniross/epistemic-pruning-engine",
-  "last_updated": "2026-12-11T12:47:17.515826+00:00",
-  "total_days_tracked": 211,
+  "last_updated": "2026-12-12T12:57:37.976770+00:00",
+  "total_days_tracked": 212,
   "total_clones": 214,
   "max_unique_cloners_in_window": 71,
   "first_tracked": "2026-03-27",
-  "last_tracked": "2026-12-11",
+  "last_tracked": "2026-12-12",
   "daily_history": [
     {
       "date": "2026-03-27",
@@ -1061,6 +1061,11 @@
       "date": "2026-12-11",
       "clones": 2,
       "unique_cloners": 2
+    },
+    {
+      "date": "2026-12-12",
+      "clones": 0,
+      "unique_cloners": 0
     }
   ]
 }
