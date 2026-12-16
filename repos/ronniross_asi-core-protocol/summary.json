@@ -1,11 +1,11 @@
 {
   "repo_name": "ronniross/asi-core-protocol",
-  "last_updated": "2026-12-15T17:35:56.928893+00:00",
-  "total_days_tracked": 267,
-  "total_clones": 252,
+  "last_updated": "2026-12-16T10:33:50.750793+00:00",
+  "total_days_tracked": 268,
+  "total_clones": 254,
   "max_unique_cloners_in_window": 30,
   "first_tracked": "2026-02-03",
-  "last_tracked": "2026-12-15",
+  "last_tracked": "2026-12-16",
   "daily_history": [
     {
       "date": "2026-02-03",
@@ -1341,6 +1341,11 @@
       "date": "2026-12-15",
       "clones": 5,
       "unique_cloners": 5
+    },
+    {
+      "date": "2026-12-16",
+      "clones": 2,
+      "unique_cloners": 2
     }
   ]
 }
