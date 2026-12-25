@@ -1,11 +1,11 @@
 {
   "repo_name": "ronniross/asi-dynamic-core",
-  "last_updated": "2026-12-24T04:04:53.982334+00:00",
-  "total_days_tracked": 276,
+  "last_updated": "2026-12-25T03:50:54.802153+00:00",
+  "total_days_tracked": 277,
   "total_clones": 101,
   "max_unique_cloners_in_window": 4,
   "first_tracked": "2026-02-03",
-  "last_tracked": "2026-12-24",
+  "last_tracked": "2026-12-25",
   "daily_history": [
     {
       "date": "2026-02-03",
@@ -1384,6 +1384,11 @@
     },
     {
       "date": "2026-12-24",
+      "clones": 0,
+      "unique_cloners": 0
+    },
+    {
+      "date": "2026-12-25",
       "clones": 0,
       "unique_cloners": 0
     }
