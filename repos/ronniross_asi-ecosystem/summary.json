@@ -1,11 +1,11 @@
 {
   "repo_name": "ronniross/asi-ecosystem",
-  "last_updated": "2026-12-30T04:07:06.060211+00:00",
-  "total_days_tracked": 282,
-  "total_clones": 453,
+  "last_updated": "2026-12-31T04:19:03.599807+00:00",
+  "total_days_tracked": 283,
+  "total_clones": 457,
   "max_unique_cloners_in_window": 58,
   "first_tracked": "2026-02-03",
-  "last_tracked": "2026-12-30",
+  "last_tracked": "2026-12-31",
   "daily_history": [
     {
       "date": "2026-02-03",
@@ -1415,6 +1415,11 @@
     {
       "date": "2026-12-30",
       "clones": 3,
+      "unique_cloners": 2
+    },
+    {
+      "date": "2026-12-31",
+      "clones": 4,
       "unique_cloners": 2
     }
   ]
